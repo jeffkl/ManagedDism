@@ -13,7 +13,7 @@
   </ItemGroup>
   <ItemGroup>
     <GlobalPackageReference Include="Microsoft.Build.Artifacts" Version="6.2.1" />
-    <GlobalPackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.403" />
+    <GlobalPackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.100" />
     <GlobalPackageReference Include="Nerdbank.GitVersioning" Version="3.10.94" />
     <Compile Include="$(MSBuildThisFileDirectory)src\GlobalSuppressions.cs" Link="%(Filename)%(Extension)" />
   </ItemGroup>
